@@ -1,0 +1,14 @@
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\bin\Debug\net9.0\GradingSystemC#CY.exe
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\bin\Debug\net9.0\GradingSystemC#CY.deps.json
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\bin\Debug\net9.0\GradingSystemC#CY.runtimeconfig.json
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\bin\Debug\net9.0\GradingSystemC#CY.dll
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\bin\Debug\net9.0\GradingSystemC#CY.pdb
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\obj\Debug\net9.0\GradingSystemC#CY.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\obj\Debug\net9.0\GradingSystemC#CY.AssemblyInfoInputs.cache
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\obj\Debug\net9.0\GradingSystemC#CY.AssemblyInfo.cs
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\obj\Debug\net9.0\GradingSystemC#CY.csproj.CoreCompileInputs.cache
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\obj\Debug\net9.0\GradingSystemC#CY.dll
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\obj\Debug\net9.0\refint\GradingSystemC#CY.dll
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\obj\Debug\net9.0\GradingSystemC#CY.pdb
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\obj\Debug\net9.0\GradingSystemC#CY.genruntimeconfig.cache
+C:\Users\thatn\Documents\Projects\CSharp\GradingSystemC#CY\obj\Debug\net9.0\ref\GradingSystemC#CY.dll
